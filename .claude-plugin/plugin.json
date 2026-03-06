@@ -1,0 +1,9 @@
+{
+  "name": "miro-bpmn",
+  "description": "Build professional BPMN-style swim lane flowcharts in Miro using the Miro REST API. Supports custom roles, color-coded swim lanes, date timelines, annotations, and troubleshooting chains.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Scaletopia",
+    "email": "saqlainalimirza1@gmail.com"
+  }
+}
